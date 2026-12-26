@@ -1,0 +1,21 @@
+#!/usr/bin/make -f
+export CARGO_TARGET_DIR ?= $(CURDIR)/target
+%:
+	dh $@
+override_dh_auto_configure:
+override_dh_auto_clean:
+override_dh_auto_build:
+	cargo build --release --locked
+override_dh_auto_test:
+	cargo test --release --locked
+override_dh_auto_install:
+	install -d debian/libilos-weather/usr/share/libilos/apps/weather
+	cp -r app.json qml debian/libilos-weather/usr/share/libilos/apps/weather/
+	install -D -m644 datos/org.libilos.Clima.desktop debian/libilos-weather/usr/share/applications/org.libilos.Clima.desktop
+	install -D -m644 datos/org.libilos.Clima.svg debian/libilos-weather/usr/share/icons/hicolor/scalable/apps/org.libilos.Clima.svg
+	install -D -m755 -t debian/libilos-weather/usr/lib/libilos $(CARGO_TARGET_DIR)/release/libilos-weather-nucleo
+	install -D -m644 servicio/libilos-clima.service debian/libilos-weather/usr/lib/systemd/user/libilos-clima.service
+	install -D -m644 servicio/libilos-clima.timer debian/libilos-weather/usr/lib/systemd/user/libilos-clima.timer
+override_dh_strip:
+	dh_strip --no-automatic-dbgsym
+override_dh_installsystemduser:

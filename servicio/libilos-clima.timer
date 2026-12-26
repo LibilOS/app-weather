@@ -1,0 +1,8 @@
+[Unit]
+Description=Clima al día
+[Timer]
+OnStartupSec=2min
+OnUnitActiveSec=45min
+RandomizedDelaySec=5min
+[Install]
+WantedBy=timers.target

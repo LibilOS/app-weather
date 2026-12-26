@@ -1,0 +1,13 @@
+Source: libilos-weather
+Section: misc
+Priority: optional
+Maintainer: LibilOS <libilos@localhost>
+Build-Depends: debhelper-compat (= 13), cargo, libsqlite3-dev, pkg-config
+Standards-Version: 4.7.2
+Rules-Requires-Root: no
+
+Package: libilos-weather
+Architecture: arm64
+Depends: ${shlibs:Depends}, ${misc:Depends}, libilos-kit (>= 0.1.0), curl
+Description: Clima de LibilOS
+ El tiempo de hoy y de los próximos diez días.

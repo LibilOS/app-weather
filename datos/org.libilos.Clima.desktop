@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Name=Clima
+Comment=El tiempo de hoy y de los próximos diez días.
+Exec=libilos-app /usr/share/libilos/apps/weather %U
+Icon=org.libilos.Clima
+Terminal=false
+StartupWMClass=org.libilos.Clima
+Categories=Utility;
+X-LibilOS-Trazo=M8 9.500a4 4 0 1 1 7.500 2M9 19h8a3.300 3.300 0 0 0 .3-6.600A5 5 0 0 0 8 13a3 3 0 0 0 1 6zM11 2.500v1M5 5l.7.7M17 5l-.7.7
+X-LibilOS-Color=cielo
+X-LibilOS-Permisos=ubicacion;

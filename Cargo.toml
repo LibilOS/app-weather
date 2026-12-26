@@ -1,0 +1,18 @@
+[package]
+name = "libilos-weather"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.85"
+resolver = "3"
+license = "GPL-3.0-or-later"
+
+[[bin]]
+name = "libilos-weather-nucleo"
+path = "src/main.rs"
+
+[dependencies]
+libilos-kit = { path = "../../libs/ui-kit/rust" }
+
+[profile.release]
+lto = "thin"
+strip = "debuginfo"

@@ -1,0 +1,4 @@
+from ensayo import *
+W = os.path.expanduser('~/.local/share/libilos/widgets/clima.json')
+abrir(espera=1.5); ve('¿De qué ciudad'); toca('Elegir una ciudad'); escribe('Mérida'); time.sleep(2.5); foto('1-buscar'); punto(200, 180); ve('Se siente como', espera=15); foto('2-ahora'); variantes('3')
+igual('Mérida' in open(W).read(), True, 'widget'); toca('Lugares'); punto(200, 105); escribe('Toluca'); time.sleep(2.5); punto(200, 180); time.sleep(4); arrastra((200, 700), (200, 200)); ve('Datos de Open-Meteo'); l = textos(); c = json.load(open(os.path.expanduser('~/.config/libilos/clima.json')))['lugares'][1]['id']; d = json.load(open(os.path.expanduser('~/.cache/libilos/clima/' + c + '.json'))); ve('Se pone a las ' + d['pone']); foto('4-otra'); toca('Lugares'); toca('Fahrenheit'); foto('5-lugares'); toca('Atrás'); arrastra((60, 300), (350, 300)); time.sleep(.6); foto('6-primera'); fin()

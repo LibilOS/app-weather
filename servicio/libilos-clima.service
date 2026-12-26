@@ -1,0 +1,5 @@
+[Unit]
+Description=Actualiza el widget de Clima
+[Service]
+Type=oneshot
+ExecStart=/usr/lib/libilos/libilos-weather-nucleo --actualiza
