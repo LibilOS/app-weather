@@ -1,3 +1,9 @@
+libilos-weather (0.1.1) trixie; urgency=medium
+
+  * La ubicación sale del GPS y espera hasta 2 minutos a la primera posición.
+
+ -- LibilOS <libilos@localhost>  Sat, 26 Dec 2026 18:30:00 -0600
+
 libilos-weather (0.1.0) trixie; urgency=medium
 
   * Primera versión.

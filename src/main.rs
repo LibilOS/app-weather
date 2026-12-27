@@ -172,7 +172,8 @@ fn main() {
                 refrescar(false);
             }
             "aqui" => hilo(|| {
-                let r = ubicacion::ahora(ID, 4).and_then(|l| {
+                aviso("Buscando tu ubicación. Puede tardar un par de minutos.");
+                let r = ubicacion::ahora(ID, 8).and_then(|l| {
                     let r = |x: f64| (x * 100.0).round() / 100.0;
                     agregar("aqui".into(), "Mi ubicación", "", r(l.lat), r(l.lon))
                 });
