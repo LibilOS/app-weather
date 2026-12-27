@@ -1,3 +1,9 @@
+libilos-weather (0.1.2) trixie; urgency=medium
+
+  * Puede usar Wi-Fi y redes móviles para ubicarse, si se activa en Ajustes.
+
+ -- LibilOS <libilos@localhost>  Sun, 27 Dec 2026 06:00:00 -0600
+
 libilos-weather (0.1.1) trixie; urgency=medium
 
   * La ubicación sale del GPS y espera hasta 2 minutos a la primera posición.
