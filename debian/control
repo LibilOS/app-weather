@@ -8,6 +8,6 @@ Rules-Requires-Root: no
 
 Package: libilos-weather
 Architecture: arm64
-Depends: ${shlibs:Depends}, ${misc:Depends}, libilos-kit (>= 0.1.0), curl
+Depends: ${shlibs:Depends}, ${misc:Depends}, libilos-kit (>= 0.1.7), curl
 Description: Clima de LibilOS
  El tiempo de hoy y de los próximos diez días.
