@@ -1,3 +1,9 @@
+libilos-weather (0.1.3) trixie; urgency=medium
+
+  * Espera hasta 5 minutos la ubicación: tras reiniciar, el GPS tarda más.
+
+ -- LibilOS <libilos@localhost>  Fri, 01 Jan 2027 20:15:06 -0600
+
 libilos-weather (0.1.2) trixie; urgency=medium
 
   * Puede usar Wi-Fi y redes móviles para ubicarse, si se activa en Ajustes.
